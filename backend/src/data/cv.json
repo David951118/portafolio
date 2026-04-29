@@ -1,0 +1,20 @@
+{
+  "fullName": "David Sebastián Montes Zarama",
+  "title_es": "Desarrollador Web y Móvil · Frontend / Full Stack",
+  "title_en": "Web & Mobile Developer · Frontend / Full Stack",
+  "location": "Colombia",
+  "email": "dsmontes95@gmail.com",
+  "phone": "+57 316 629 7641",
+  "linkedin": "https://www.linkedin.com/in/david-sebastian-montes-zarama-752349213",
+  "github": "https://github.com/David951118",
+  "githubUser": "David951118",
+  "summary_es": "Desarrollador Web y Móvil con experiencia en aplicaciones escalables y de alto rendimiento usando React, React Native, Node.js, Laravel y Symfony.",
+  "summary_en": "Web & Mobile Developer with experience building scalable, high-performance apps using React, React Native, Node.js, Laravel and Symfony.",
+  "skills": {
+    "frontend": ["React.js", "React Native", "AngularJS", "TypeScript", "Tailwind CSS", "Bootstrap"],
+    "backend": ["Node.js", "Express.js", "PHP", "Symfony", "Laravel"],
+    "databases": ["PostgreSQL", "SQL"],
+    "cloud": ["AWS", "Google Cloud", "REST APIs"],
+    "tools": ["Linux (Rocky)", "Apache", "PHP-FPM", "JWT", "Joi", "Git"]
+  }
+}

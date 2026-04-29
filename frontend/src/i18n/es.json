@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "skills": "Skills",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "play": "Jugar",
+    "repos": "Repos",
+    "education": "Educación",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "tagline": "Construyendo experiencias web y móviles desde Colombia",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Contactar",
+    "scroll": "Scroll para explorar"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "stat_years": "años codeando",
+    "stat_repos": "repos en GitHub",
+    "stat_stacks": "stacks dominados"
+  },
+  "skills": { "title": "Stack técnico" },
+  "experience": { "title": "Experiencia profesional", "current": "Actualidad" },
+  "projects": {
+    "title": "Proyectos destacados",
+    "subtitle": "Selección curada del trabajo que mejor representa lo que hago.",
+    "viewRepo": "Ver repositorio",
+    "viewDemo": "Demo en vivo",
+    "loading": "Cargando proyectos…",
+    "error": "No se pudieron cargar los proyectos."
+  },
+  "liveGame": {
+    "tag": "Live · Deployed",
+    "title": "Juega ahora: Adivina la palabra",
+    "subtitle": "Mi juego de adivinar la palabra desplegado en Netlify. Inspirado en Wordle con estética cyberpunk.",
+    "cta": "Jugar en vivo",
+    "ctaRepo": "Ver repositorio"
+  },
+  "repos": {
+    "title": "Todos mis repositorios",
+    "subtitle": "Lista completa desde GitHub, ordenada por última actualización.",
+    "show": "Ver todos los repositorios",
+    "hide": "Ocultar listado",
+    "loading": "Consultando GitHub…",
+    "error": "No se pudo conectar con GitHub.",
+    "updated": "Actualizado",
+    "stars": "estrellas"
+  },
+  "education": { "title": "Educación" },
+  "contact": {
+    "title": "Hablemos",
+    "subtitle": "Disponible para oportunidades remotas y colaboraciones.",
+    "downloadCV": "Descargar CV"
+  },
+  "footer": {
+    "built": "Hecho con React + Express",
+    "rights": "Todos los derechos reservados."
+  }
+}

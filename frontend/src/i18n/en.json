@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "play": "Play",
+    "repos": "Repos",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Building web and mobile experiences from Colombia",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch",
+    "scroll": "Scroll to explore"
+  },
+  "about": {
+    "title": "About me",
+    "stat_years": "years coding",
+    "stat_repos": "GitHub repos",
+    "stat_stacks": "stacks mastered"
+  },
+  "skills": { "title": "Tech stack" },
+  "experience": { "title": "Professional experience", "current": "Present" },
+  "projects": {
+    "title": "Featured projects",
+    "subtitle": "A curated selection of the work that best represents what I do.",
+    "viewRepo": "View repository",
+    "viewDemo": "Live demo",
+    "loading": "Loading projects…",
+    "error": "Could not load projects."
+  },
+  "liveGame": {
+    "tag": "Live · Deployed",
+    "title": "Play now: Guess the word",
+    "subtitle": "My word-guessing game deployed on Netlify. Wordle-inspired with a cyberpunk twist.",
+    "cta": "Play live",
+    "ctaRepo": "View repository"
+  },
+  "repos": {
+    "title": "All my repositories",
+    "subtitle": "Full list pulled from GitHub, sorted by last update.",
+    "show": "Show all repositories",
+    "hide": "Hide list",
+    "loading": "Querying GitHub…",
+    "error": "Could not reach GitHub.",
+    "updated": "Updated",
+    "stars": "stars"
+  },
+  "education": { "title": "Education" },
+  "contact": {
+    "title": "Let's talk",
+    "subtitle": "Open to remote opportunities and collaborations.",
+    "downloadCV": "Download CV"
+  },
+  "footer": {
+    "built": "Built with React + Express",
+    "rights": "All rights reserved."
+  }
+}

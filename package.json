@@ -1,0 +1,20 @@
+{
+  "name": "portafolio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Portafolio personal de David Sebastián Montes Zarama — frontend React + backend Express",
+  "author": "David Sebastián Montes Zarama <dsmontes95@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:frontend dev:backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm-run-all build:backend build:frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "build:backend": "npm run build --prefix backend",
+    "install:all": "npm install && npm install --prefix frontend && npm install --prefix backend"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
